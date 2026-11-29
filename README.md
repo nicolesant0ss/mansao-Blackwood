@@ -11,4 +11,4 @@ Jogo narrativo de mistério em que as escolhas do jogador mudam o caminho da his
 HTML, CSS e JavaScript
 
 ## Como jogar
-Baixe o projeto e abra o arquivo `index.html` no navegador.
+acesse o link disponível 
